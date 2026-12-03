@@ -53,6 +53,6 @@ Funcionalidades mais avançadas poderão ser incorporadas em versões futuras, c
 
 ## 7. Status do desenvolvimento
 
-**Em desenvolvimento.**
+**Concluído.**
 
-Versão atual: V1.0 (planejada).
+Versão atual: V1.0.0.
